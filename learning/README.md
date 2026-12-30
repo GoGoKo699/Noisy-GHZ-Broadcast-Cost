@@ -45,3 +45,9 @@ The first 10 steps develop the background. The remaining 20 connect the proof to
 | M30 | Where is the gain strict? | Compare the convolution with both error parameters. | [Proof](../science/coherence.md) |
 
 Compare the [literature](../references/README.md) with the [finite checks](../verification/README.md).
+
+## Sublinear reports leave the Bell rate unchanged
+
+Use [John Watrous, *The Theory of Quantum Information* (2018)](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf), §§3.1 and 6.1 alongside the existing milestones. Pull a Bell test back through the receiver protocol. Why does its diagonal bound survive arbitrary receiver messages? Compare the Hamming-distance estimate at rates 0.40 and 0.48.
+
+[Work through the argument](../science/sublinear-reports.md).

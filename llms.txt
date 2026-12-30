@@ -8,3 +8,6 @@ A hub and two receivers share noisy GHZ triples. The hub may broadcast once, wit
 - references/README.md separates prior results from this contribution.
 - learning/README.md maps 30 milestones from Watrous to the proof.
 - verification/README.md explains the checks. It tests the coherence inequality on random states up to four qubits and checks equality for biased X-basis mixtures.
+
+Sublinear reports leave the Bell rate unchanged — science/sublinear-reports.md
+At phase-error probability 0.1 and a half-bit broadcast budget per triple the capacity remains 0.30268413473047… Bell pairs per triple. Both 0.40 and 0.48 require linear reports.
