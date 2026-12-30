@@ -18,6 +18,14 @@ Here h is binary entropy and c ranges from zero to one. With prior reports the r
 
 Run `python3 verification/check.py` from the repository root. It tests the coherence inequality on random states up to four qubits and checks equality for biased X-basis mixtures. See [verification](verification/README.md) for requirements.
 
+## Sublinear reports leave the Bell rate unchanged
+
+At phase-error probability 0.1 and a half-bit broadcast budget per triple the capacity remains 0.30268413473047… Bell pairs per triple. Both 0.40 and 0.48 require linear reports.
+
+The sharp one-coordinate coherence inequality controls the decay of powers of a noisy hub effect. See also [Entanglement-Distillation-Feedback](https://github.com/GoGoKo699/Entanglement-Distillation-Feedback). Guessing the entire incoming report preserves the unnormalized contribution of every matching branch to the Bell overlap.
+
+[Result and argument](science/sublinear-reports.md) · [Reproducible checks](verification/check_sublinear_reports.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
